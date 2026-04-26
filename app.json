@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "exm3",
+    "plugins": [
+      "expo-video",
+      "expo-router",
+      "expo-web-browser"
+    ]
   }
 }
